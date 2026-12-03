@@ -1,15 +1,15 @@
 basics:
   name: Ankit Bhalla
-  label: DevOps Specialist
+  label: Staff DevOps Engineer
   picture: https://s.gravatar.com/avatar/73933ba8d75d31ff10eefba6b2ea087b?s=80
   email: mail@ankitbhalla.com
   website: https://info.ankitbhalla.com
   phone: (91) 958-226-2929
   summary: |
-      Certified Devops Engineer having sixteen years of hands-on experience in architecting/ automating and optimizing mission-critical deployments over a large infrastructure and having experience in all phases of the software development life - cycle (SDLC) with specific focus on the build and release of quality software Waterfall, Agile/Scrum, Lean practices.
+      Certified Devops Engineer with more than fifteen years of hands-on experience in architecting/ automating and optimizing mission-critical deployments over a large infrastructure and having experience in all phases of the software development life - cycle (SDLC) with specific focus on the build and release of quality software Waterfall, Agile/Scrum, Lean practices.
   location:
     countryCode: IN
-    region: New Delhi
+    region: Bengaluru
   profiles:
     - network: Twitter
       username: Ankit Bhalla
