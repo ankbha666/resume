@@ -6,7 +6,7 @@ basics:
   website: https://info.ankitbhalla.com
   phone: (91) 958-226-2929
   summary: |
-      Certified Devops Engineer having fourteen years of hands-on experience in architecting/ automating and optimizing mission-critical deployments over a large infrastructure and having experience in all phases of the software development life - cycle (SDLC) with specific focus on the build and release of quality software Waterfall, Agile/Scrum, Lean practices.
+      Certified Devops Engineer having sixteen years of hands-on experience in architecting/ automating and optimizing mission-critical deployments over a large infrastructure and having experience in all phases of the software development life - cycle (SDLC) with specific focus on the build and release of quality software Waterfall, Agile/Scrum, Lean practices.
   location:
     countryCode: IN
     region: New Delhi
@@ -21,16 +21,21 @@ basics:
       username: ankitbhalla
       url: https://www.linkedin.com/in/ankit-bhalla-70528218
 work:
-  - company: Nielsen Media Research
-    position: DevOps Architect/ Sr Staff Engineer
-    website: https://www.nielsen.com/
-    startDate: '2024-09-24'
-    summary: Managing cloud native platform for onboarding big data workloads for Multi tenants over AWS cloud.
+  - company: Warner Bros. Discovery
+    position: Staff Engineer
+    website: https://www.wbd.com/
+    startDate: '2025-03-24'
+    summary: Building and operating the multi-tenant observability platform - metrics, logging and data processing - serving nine AWS regions across the Bolt streaming estate.
     highlights:
-      - Help teams onboarding to Multi-tenant Platform (Kubernetes as a Service) that runs hierarchical namespace controller for tenant isolation.
-      - Managing observability pipeline called Manta for tenants onboarding using gitlab pipeline with custom onboarding api for basic scaffolding along with prometheus-stack components and custom controller built for thanos service discovery.
-      - Performing Day 2 operations on platform components like terraform modules upgrades, cluster version upgrades, node patching, certificates rotations for mTLS  and maintaining scripts (bash, python, go) for housekeeping.
-      - Ongoing KT sessions for Airflow DAGs, Spark operator running on Kubernetes, Kafka, Trino (Query as a Service) for big data workloads.
+      - Designed the multi-region active-active disaster recovery architecture for Grafana across multiple regions - Route 53 latency and failover routing with calculated health checks, Aurora PostgreSQL Global Database on the managed global writer endpoint, planned switchover versus unplanned failover semantics, Okta OIDC session continuity across regions, with documented RTO/RPO and a rehearsed failback procedure.
+      - Led the in-place Grafana 10 to 13 upgrade across three major versions - rehearsed end to end against a production-scale clone, repaired the malformed dashboard JSON that aborted the now-mandatory unified storage migration, moved the database to a new Aurora PostgreSQL 17 cluster on a dedicated schema with change data capture keeping it current until cutover, and traced post-upgrade dropdown failures (HTTP 414 on GET label-value lookups) to a dashboard fix pattern, with scanners that located the affected dashboards across dashboards-as-code repositories and live instances.
+      - Built GCP cost attribution for metering by writing a Go exporter that reads Cloud Asset Inventory and republishes per-resource ownership labels as Prometheus series, joined onto Cloud Monitoring metrics through group_left recording rules; authenticated keylessly from EKS to GCP via Workload Identity Federation with no service account keys in play. Extended it to multiple projects with recursive folder discovery, per-project quota self-billing to remove a shared API rate limit, and per-project failure isolation.
+      - Wrote Kubernetes controllers and sidecars in Go on client-go informers and watch streams, including a readiness-gating handoff controller that eliminates stale-marker gaps in Amazon Managed Prometheus when kube-state-metrics pods roll, by proving watch-stream stability and store population before a replacement pod takes over; provisioned supporting cloud resources declaratively through Crossplane.
+      - Authored and shipped the MaaS Data-Processing SDK - a Python/PySpark framework turning a declarative YAML job spec into running pipelines, with a JSON-Schema-validated job contract, nineteen source and sink connectors (Amazon Managed Prometheus, OpenSearch, Athena, Kafka, Iceberg, Delta, Snowflake, Postgres, S3), a data-quality engine with watermark state, and code generators targeting Airflow DAGs, Databricks jobs and notebooks, and Flink deployments.
+      - Migrated the logging agent fleet from Fluentd to Fluent Bit across nine AWS regions, shipping a purpose-built logging-agent image to regional ECR and rolling the cutover behind a per-cluster feature flag so a region could be reverted independently, while preserving enrichment, sampling, throttling and cold-storage delivery behaviour.
+      - Authored Prometheus alerting and recording rules through a Terraform module generating rule groups into Amazon Managed Prometheus, with a P0/P1 severity matrix routed to PagerDuty and promtool unit tests covering every rule against synthetic series.
+      - Operated cross-region metric federation with Promxy fanning queries across 35 server groups in nine regions through SigV4 sidecars, and tuned the Grafana Alloy collector fleet - clustering and target distribution, WAL sizing, GOMEMLIMIT and HPA behaviour - adding predictive alerting with predict_linear to catch memory exhaustion before it happened.
+      - Delivered as code throughout - Terraform and Terragrunt across four environments and multiple regions, Flux GitOps reconciling Helm charts onto EKS with per-cluster value overlays, and Grafana dashboards as code.
 
   - company: Oracle
     position: Principal Member of Technical Staff
@@ -40,11 +45,11 @@ work:
     summary: Help building cloud native platform for onboarding oracle fusion applications over Oracle cloud infrastructure and kubernetes.
     highlights:
       - Designing the highly scalable self service opinionated multi-tenant platform on oracle cloud infrastructure, as the primary control plane component using openapi schema specifications for custom resources with other cncf graduated tools.
-      - Building internal platform infrastructure componenets using Temporal Workflows using Go-lang SDK+Terraform modules as management plane on oci as custom controllers creating multiple interconnected resources such as (VCN, Private Endpoints,OKE cluster, Multi Nodegroup support with cluster-autoscaler, Load Balancers, DNS) along with custom controller for helm applications workloads other operators deployments with dependencies versioning support.
+      - Building internal platform infrastructure components using Temporal Workflows using Go-lang SDK+Terraform modules as management plane on oci as custom controllers creating multiple interconnected resources such as (VCN, Private Endpoints,OKE cluster, Multi Nodegroup support with cluster-autoscaler, Load Balancers, DNS) along with custom controller for helm applications workloads other operators deployments with dependencies versioning support.
       - Setup routing plane components artifacts kustomize, helm charts for ingress, load balancers, linkerd service mesh for mTLS, cert-manager, calico for network policies other data plane components opa engine, gatekeeper for guard rails on oracle kubernetes engine.
       - Setup observability pipelines on data plane with open telemetry collector using prometheus, loki, tempo, mimir, thanos, Grafana for log, metrics and tracing.
-      - Part of geophrically distributed team using scrum framework to build and deploy platform components for monthly cadence releases with code-reviews and automated testing frameworks on YAML schema reference for OCI Pipelines
-      - Providing on-call support for multiple dev teams to onbaord and troubleshooting failed applications and services.
+      - Part of geographically distributed team using scrum framework to build and deploy platform components for monthly cadence releases with code-reviews and automated testing frameworks on YAML schema reference for OCI Pipelines
+      - Providing on-call support for multiple dev teams to onboard and troubleshoot failed applications and services.
       - Maintaining playbooks and documentation, housekeeping of platform components kubernetes ami, versions, nodes, certificates rotations using bash shell scripting, python and go sdks.
 
   - company: British Telecom
@@ -73,7 +78,7 @@ work:
       - Implement Git branching strategies for multiple microservices for release management. 
       - SonarQube and Nightwatch to keep quality and velocity
       - Lead the implementation of secure cloud architecture best practices & Pioneered Infrastructure-As-Code wherever possible
-      - Deployed from zero full AWS infrastructure utilizing EKS for development and production clusters. Secured the system in order to be compliant with GDPR and HIPAA. Utilized Gitlab CI and Helm Charts for continues delivery and releases. Supported HA RDS clusters with read-replicas for zero-downtime database access.
+      - Deployed from zero full AWS infrastructure utilizing EKS for development and production clusters. Secured the system in order to be compliant with GDPR and HIPAA. Utilized Gitlab CI and Helm Charts for continuous delivery and releases. Supported HA RDS clusters with read-replicas for zero-downtime database access.
       - Automated the entire incident process including alerting, documenting and recording of all incidents using Slack, Pagerduty, Jira and Dynatrace.
       - Own the reliability of production systems across development and production environments in US, EU and APAC.
       - Responsible Secrets management using AWS secrets manager integrated with our CI/CD pipeline along with being used by all services for secure transportation of secrets and Okta as IDP provider.
@@ -115,7 +120,7 @@ work:
     website: http://optum.com/
     startDate: '2014-07-07'
     endDate: '2015-10-23'
-    summary: Build and Release Eningeer
+    summary: Build and Release Engineer
     highlights:
       - Migration of code repository from svn to hosted git.
       - Creating a fully Automated Build and Deployment Platform and coordinating code builds, promotions and orchestrated deployments.
@@ -178,16 +183,17 @@ skills:
     level: Master
     keywords:
       - Amazon Web Services
+      - Google Cloud Platform
       - Oracle Cloud Infrastructure
-      - Microsoft Azure
   - name: Automation
     level: Master
     keywords: 
       - Terraform
+      - Terragrunt
       - CrossPlane
+      - Kubernetes Controllers (client-go)
       - CloudFormation
       - Ansible
-      - Backstage
   - name: Orchestration
     level: Master
     keywords:
@@ -196,31 +202,37 @@ skills:
       - Rancher
       - Helm
       - Kustomize
-      - Service Mesh (Linkerd, Istio)
-  - name: Continous Integration
+      - Service Mesh
+  - name: Continuous Integration
     level: Master
     keywords: 
       - Jenkins
       - Github Actions
-      - Azure Devops
-      - SonarQube
       - Temporal Workflows
       - ArgoCD
-  - name: Monitoring
+  - name: Observability
     level: Master
     keywords: 
       - Prometheus
-      - Loki
-      - Jaeger
-      - Dynatrace
+      - PromQL
+      - Amazon Managed Prometheus (AMP)
+      - Elasticsearch
+      - Grafana Alloy
+      - Promxy
+      - Thanos
       - Grafana
-  - name: Log Aggregation
+      - Fluent Bit
+      - Fluentd
+      - OpenSearch
+      - Open Telemetry Collector
+  - name: Data Processing
     level: Master
     keywords:
-      - Fluentd
-      - Kafka
-      - Elasticsearch
-      - Open Telemetry Collector
+      - Apache Airflow
+      - Apache Spark
+      - Apache Flink
+      - Amazon Athena
+      - Apache Kafka
   - name: Scripting
     level: Master
     keywords: 
